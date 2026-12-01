@@ -1,0 +1,1 @@
+import{t as e}from"./esm.BV-ZIzB0.js";import{i as t,n,u as r}from"./src.B-_TzBqg.js";var i=new(t(n,{...r(),...e()}))({container:`container`,autoFit:!0});i.options({type:`sunburst`,data:{type:`fetch`,value:`https://gw.alipayobjects.com/os/antfincdn/ryp44nvUYZ/coffee.json`},animate:{enter:{type:`waveIn`}},coordinate:{type:`polar`,innerRadius:0}}),i.render();
